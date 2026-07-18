@@ -19,7 +19,7 @@ Power BI, DAX, Power Query, SQL
 - Production is fairly evenly distributed across Factories A–E, with Factory C leading slightly
 
 ## Dashboard Preview
-![Executive Summary](screenshot-executive.png)
+![Executive Summary](screenshot.png)
 
 ## Pages
 - **Executive** — high-level KPIs and trends
