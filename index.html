@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Manufacturing BI Dashboard"
+version = "1.0.0"
+id = "artifacts/mfg-bi-dashboard"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23287
+
+[services.development]
+run = "pnpm --filter @workspace/mfg-bi-dashboard run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mfg-bi-dashboard", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/mfg-bi-dashboard/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23287"
+BASE_PATH = "/"
